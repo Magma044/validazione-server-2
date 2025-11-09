@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validazione</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="dati" action="/dati" method="GET">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome">
+
+        <label for="cognome">Cognome</label>
+        <input type="text" id="cognome" name="cognome">
+
+        <label for="eta">Età</label>
+        <input type="number" id="eta" name="eta">
+
+        <label for="sesso">Sesso</label>
+        <select id="sesso" name="sesso">
+            <option value="Uomo">Uomo</option>
+            <option value="Donna">Donna</option>
+        </select>
+
+        <label for="statocivile">Stato Civile</label>
+        <select id="statocivile" name="statocivile">
+            <option value="Celibe/Nubile">Celibe/Nubile</option>
+            <option value="Coniugato">Coniugato</option>
+            <option value="Vedovo">Vedovo</option>
+            <option value="Divorziato">Divorziato</option>
+        </select>
+
+        <label for="hobby">Hobby preferito</label>
+        <select id="hobby" name="hobby">
+            <option value="Attaccare la Francia">Attaccare la Francia</option>
+            <option value="Rifondare l'Impero Romano d'Occidente">Rifondare l'Impero Romano d'Occidente</option>
+            <option value="Aumentare il tasso d'inflazione del Venezuela">Aumentare il tasso d'inflazione del Venezuela</option>
+        </select>
+
+        <input type="submit" value="Invia">
+    </form>
+</body>
+</html>
